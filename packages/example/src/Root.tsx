@@ -204,6 +204,8 @@ import {FastUpdates} from './VisualModeTests/FastUpdates';
 import {FastUpdatesNested} from './VisualModeTests/FastUpdatesNested';
 import {VoiceVisualization} from './voice-visualization';
 import {WhisperWeb} from './WhisperWeb';
+import {FantasyWorldUniverse} from './FantasyWorld';
+import {totalDuration as fantasyWorldDuration} from './FantasyWorld/data';
 
 class Vector2 {
 	readonly x: number;
@@ -2167,6 +2169,14 @@ export const Index: React.FC = () => {
 				height={720}
 				fps={30}
 				durationInFrames={2 * 60 * 30}
+			/>
+			<Composition
+				id="FantasyWorldUniverse"
+				component={FantasyWorldUniverse}
+				width={1280}
+				height={720}
+				fps={30}
+				durationInFrames={fantasyWorldDuration}
 			/>
 		</>
 	);
