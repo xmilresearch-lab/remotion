@@ -39,6 +39,7 @@ import {FreezeExample} from './Freeze/FreezeExample';
 import {FreezePortion} from './FreezePortion/FreezePortion';
 import {GoogleFontsCjk} from './GoogleFontsCjk/GoogleFontsCjk';
 import {Green} from './Green';
+import {HarboringLight} from './HarboringLight';
 import {HlsDemo} from './Hls/HlsDemo';
 import {
 	HlsMediaVideo,
@@ -646,6 +647,14 @@ export const Index: React.FC = () => {
 				</Folder>
 			</Folder>
 			<Folder name="creatives">
+				<Composition
+					id="HarboringLight"
+					component={HarboringLight}
+					width={1920}
+					height={1080}
+					fps={30}
+					durationInFrames={1030}
+				/>
 				<Composition
 					id="drop-dots"
 					lazyComponent={() => import('./DropDots/DropDots')}
